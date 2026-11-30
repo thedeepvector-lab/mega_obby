@@ -1,0 +1,775 @@
+{
+ "version": 1,
+ "physics": {
+  "gravity": 30.0,
+  "jumpVelocity": 11.0,
+  "doubleJumpVelocity": 10.0,
+  "runSpeed": 7.5,
+  "boostMultiplier": 1.75,
+  "bounceVelocity": 17.0,
+  "lowGravityMultiplier": 0.45,
+  "halfWidth": 0.35,
+  "safety": {
+   "1": 0.62,
+   "2": 0.72,
+   "3": 0.8
+  }
+ },
+ "levels": [
+  {
+   "id": "1-1",
+   "world": 1,
+   "index": 1,
+   "number": 1,
+   "name": "First Steps",
+   "theme": "sky",
+   "difficulty": 1,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 60,
+   "gold": 35,
+   "silver": 50,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 28,
+   "checkpoints": 1
+  },
+  {
+   "id": "1-2",
+   "world": 1,
+   "index": 2,
+   "number": 2,
+   "name": "Hop Hop Hooray",
+   "theme": "sky",
+   "difficulty": 1,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 75,
+   "gold": 40,
+   "silver": 60,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 37,
+   "checkpoints": 2
+  },
+  {
+   "id": "1-3",
+   "world": 1,
+   "index": 3,
+   "number": 3,
+   "name": "All Aboard",
+   "theme": "sky",
+   "difficulty": 1,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 75,
+   "gold": 45,
+   "silver": 65,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 28,
+   "checkpoints": 2
+  },
+  {
+   "id": "1-4",
+   "world": 1,
+   "index": 4,
+   "number": 4,
+   "name": "Cloud Steps",
+   "theme": "sky",
+   "difficulty": 2,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 70,
+   "gold": 40,
+   "silver": 60,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 32,
+   "checkpoints": 2
+  },
+  {
+   "id": "1-5",
+   "world": 1,
+   "index": 5,
+   "number": 5,
+   "name": "Bridge Builder",
+   "theme": "sky",
+   "difficulty": 2,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 75,
+   "gold": 40,
+   "silver": 65,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 29,
+   "checkpoints": 2
+  },
+  {
+   "id": "1-6",
+   "world": 1,
+   "index": 6,
+   "number": 6,
+   "name": "Sky Loop",
+   "theme": "sky",
+   "difficulty": 2,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 75,
+   "gold": 45,
+   "silver": 65,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 33,
+   "checkpoints": 2
+  },
+  {
+   "id": "1-7",
+   "world": 1,
+   "index": 7,
+   "number": 7,
+   "name": "Bouncy Castle",
+   "theme": "sky",
+   "difficulty": 2,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 60,
+   "gold": 35,
+   "silver": 50,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 26,
+   "checkpoints": 2
+  },
+  {
+   "id": "1-8",
+   "world": 1,
+   "index": 8,
+   "number": 8,
+   "name": "Island Hopper",
+   "theme": "sky",
+   "difficulty": 3,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 80,
+   "gold": 45,
+   "silver": 65,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 34,
+   "checkpoints": 2
+  },
+  {
+   "id": "1-9",
+   "world": 1,
+   "index": 9,
+   "number": 9,
+   "name": "Twisty Trail",
+   "theme": "sky",
+   "difficulty": 3,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 80,
+   "gold": 45,
+   "silver": 65,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 31,
+   "checkpoints": 3
+  },
+  {
+   "id": "1-10",
+   "world": 1,
+   "index": 10,
+   "number": 10,
+   "name": "Cloud Tower",
+   "theme": "sky",
+   "difficulty": 4,
+   "boss": true,
+   "doubleJump": false,
+   "expected": 100,
+   "gold": 55,
+   "silver": 85,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 37,
+   "checkpoints": 3
+  },
+  {
+   "id": "2-1",
+   "world": 2,
+   "index": 1,
+   "number": 11,
+   "name": "Hot Floor",
+   "theme": "lava",
+   "difficulty": 2,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 70,
+   "gold": 40,
+   "silver": 60,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 45,
+   "checkpoints": 2
+  },
+  {
+   "id": "2-2",
+   "world": 2,
+   "index": 2,
+   "number": 12,
+   "name": "Spin Doctor",
+   "theme": "lava",
+   "difficulty": 2,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 65,
+   "gold": 35,
+   "silver": 55,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 25,
+   "checkpoints": 2
+  },
+  {
+   "id": "2-3",
+   "world": 2,
+   "index": 3,
+   "number": 13,
+   "name": "Crumble Run",
+   "theme": "lava",
+   "difficulty": 3,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 75,
+   "gold": 40,
+   "silver": 60,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 36,
+   "checkpoints": 2
+  },
+  {
+   "id": "2-4",
+   "world": 2,
+   "index": 4,
+   "number": 14,
+   "name": "Hammer Time",
+   "theme": "lava",
+   "difficulty": 3,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 80,
+   "gold": 45,
+   "silver": 70,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 32,
+   "checkpoints": 2
+  },
+  {
+   "id": "2-5",
+   "world": 2,
+   "index": 5,
+   "number": 15,
+   "name": "Speed Demon",
+   "theme": "lava",
+   "difficulty": 3,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 80,
+   "gold": 45,
+   "silver": 65,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 44,
+   "checkpoints": 2
+  },
+  {
+   "id": "2-6",
+   "world": 2,
+   "index": 6,
+   "number": 16,
+   "name": "Magma Movers",
+   "theme": "lava",
+   "difficulty": 3,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 90,
+   "gold": 50,
+   "silver": 75,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 33,
+   "checkpoints": 3
+  },
+  {
+   "id": "2-7",
+   "world": 2,
+   "index": 7,
+   "number": 17,
+   "name": "Slip 'n' Sizzle",
+   "theme": "lava",
+   "difficulty": 3,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 65,
+   "gold": 40,
+   "silver": 55,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 36,
+   "checkpoints": 2
+  },
+  {
+   "id": "2-8",
+   "world": 2,
+   "index": 8,
+   "number": 18,
+   "name": "Inferno Gauntlet",
+   "theme": "lava",
+   "difficulty": 4,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 90,
+   "gold": 50,
+   "silver": 75,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 40,
+   "checkpoints": 3
+  },
+  {
+   "id": "2-9",
+   "world": 2,
+   "index": 9,
+   "number": 19,
+   "name": "Furnace Climb",
+   "theme": "lava",
+   "difficulty": 4,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 90,
+   "gold": 50,
+   "silver": 75,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 34,
+   "checkpoints": 3
+  },
+  {
+   "id": "2-10",
+   "world": 2,
+   "index": 10,
+   "number": 20,
+   "name": "Lava Escape",
+   "theme": "lava",
+   "difficulty": 5,
+   "boss": true,
+   "doubleJump": false,
+   "expected": 85,
+   "gold": 50,
+   "silver": 70,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 38,
+   "checkpoints": 4,
+   "risingLava": {
+    "start": -6.0,
+    "speed": 0.55,
+    "delay": 4.0
+   }
+  },
+  {
+   "id": "3-1",
+   "world": 3,
+   "index": 1,
+   "number": 21,
+   "name": "Laser Grid",
+   "theme": "neon",
+   "difficulty": 3,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 80,
+   "gold": 45,
+   "silver": 65,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 30,
+   "checkpoints": 2
+  },
+  {
+   "id": "3-2",
+   "world": 3,
+   "index": 2,
+   "number": 22,
+   "name": "Tightrope",
+   "theme": "neon",
+   "difficulty": 3,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 70,
+   "gold": 40,
+   "silver": 60,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 36,
+   "checkpoints": 2
+  },
+  {
+   "id": "3-3",
+   "world": 3,
+   "index": 3,
+   "number": 23,
+   "name": "Zero-G",
+   "theme": "neon",
+   "difficulty": 3,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 85,
+   "gold": 50,
+   "silver": 70,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 25,
+   "checkpoints": 2
+  },
+  {
+   "id": "3-4",
+   "world": 3,
+   "index": 4,
+   "number": 24,
+   "name": "Drop Zone",
+   "theme": "neon",
+   "difficulty": 4,
+   "boss": false,
+   "doubleJump": false,
+   "expected": 95,
+   "gold": 55,
+   "silver": 80,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 32,
+   "checkpoints": 2
+  },
+  {
+   "id": "3-5",
+   "world": 3,
+   "index": 5,
+   "number": 25,
+   "name": "Double Trouble",
+   "theme": "neon",
+   "difficulty": 4,
+   "boss": false,
+   "doubleJump": true,
+   "expected": 80,
+   "gold": 45,
+   "silver": 65,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 28,
+   "checkpoints": 3
+  },
+  {
+   "id": "3-6",
+   "world": 3,
+   "index": 6,
+   "number": 26,
+   "name": "Neon Spinners",
+   "theme": "neon",
+   "difficulty": 4,
+   "boss": false,
+   "doubleJump": true,
+   "expected": 80,
+   "gold": 45,
+   "silver": 70,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 22,
+   "checkpoints": 3
+  },
+  {
+   "id": "3-7",
+   "world": 3,
+   "index": 7,
+   "number": 27,
+   "name": "Pulse Runner",
+   "theme": "neon",
+   "difficulty": 4,
+   "boss": false,
+   "doubleJump": true,
+   "expected": 95,
+   "gold": 55,
+   "silver": 80,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 38,
+   "checkpoints": 3
+  },
+  {
+   "id": "3-8",
+   "world": 3,
+   "index": 8,
+   "number": 28,
+   "name": "Gravity Well",
+   "theme": "neon",
+   "difficulty": 4,
+   "boss": false,
+   "doubleJump": true,
+   "expected": 95,
+   "gold": 55,
+   "silver": 80,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 28,
+   "checkpoints": 3
+  },
+  {
+   "id": "3-9",
+   "world": 3,
+   "index": 9,
+   "number": 29,
+   "name": "Precision",
+   "theme": "neon",
+   "difficulty": 5,
+   "boss": false,
+   "doubleJump": true,
+   "expected": 80,
+   "gold": 45,
+   "silver": 70,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 35,
+   "checkpoints": 3
+  },
+  {
+   "id": "3-10",
+   "world": 3,
+   "index": 10,
+   "number": 30,
+   "name": "Neon Gauntlet",
+   "theme": "neon",
+   "difficulty": 5,
+   "boss": true,
+   "doubleJump": true,
+   "expected": 120,
+   "gold": 70,
+   "silver": 100,
+   "killY": -11.2,
+   "spawn": {
+    "p": [
+     0.0,
+     0.0,
+     1.5
+    ],
+    "yaw": 0.0
+   },
+   "coins": 37,
+   "checkpoints": 3
+  }
+ ]
+}

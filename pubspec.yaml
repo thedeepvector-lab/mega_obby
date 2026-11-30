@@ -1,0 +1,67 @@
+name: mega_obby
+description: "Mega Obby Challenge — a colorful 3D obstacle-course platformer built entirely in Flutter."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # State & local persistence (offline-first, no account required)
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  # Music + low-latency sound effects
+  audioplayers: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  # Branding generators (run by tool/setup_platforms.sh)
+  flutter_launcher_icons: 0.14.1
+  flutter_native_splash: 2.4.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/levels/
+    - assets/audio/
+  fonts:
+    # Display face for titles, buttons and numbers (SIL OFL 1.1)
+    - family: Lilita
+      fonts:
+        - asset: assets/fonts/LilitaOne-Regular.ttf
+    # UI body face (SIL OFL 1.1)
+    - family: Fredoka
+      fonts:
+        - asset: assets/fonts/Fredoka-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Fredoka-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Fredoka-Bold.ttf
+          weight: 700
+
+# dart run flutter_launcher_icons — artwork from tool/make_branding.py
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/branding/icon.png"
+  remove_alpha_ios: true
+  adaptive_icon_background: "#2E8BFF"
+  adaptive_icon_foreground: "assets/branding/icon_foreground.png"
+  min_sdk_android: 23
+
+# dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#2E8BFF"
+  image: "assets/branding/splash.png"
+  android_12:
+    color: "#2E8BFF"
+    image: "assets/branding/splash_android12.png"
+  android: true
+  ios: true
+  web: false
